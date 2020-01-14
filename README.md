@@ -1,1 +1,1 @@
-perf: optimize database queries for dashboard\n
+perf: optimize database queries for dashboard\nfix: resolve null pointer exception in parser\n

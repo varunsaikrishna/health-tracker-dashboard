@@ -1,1 +1,1 @@
-perf: optimize database queries for dashboard\nfix: resolve null pointer exception in parser\nfix: typo in documentation\nchore: update dependencies\nfeat: implement user profile page\n
+perf: optimize database queries for dashboard\nfix: resolve null pointer exception in parser\nfix: typo in documentation\nchore: update dependencies\nfeat: implement user profile page\nchore: cleanup dead code\n
